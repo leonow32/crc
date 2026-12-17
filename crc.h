@@ -5,7 +5,7 @@
 #include "../uCosmos/uCosmos.h"
 #include "../_config/crc_config.h"
 
-#if CRC_CONFIG_VERSION < 261116
+#if CRC_CONFIG_VERSION < 261217
 	#error "The version of the configuration file stored in the repository is not supported. Please copy `crc/template/crc_config.h` to your `_config` folder"
 #endif
 

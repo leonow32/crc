@@ -1,5 +1,6 @@
 #ifndef CRC_CONFIG_H_
 #define CRC_CONFIG_H_
+#include "_config/_config.h"
 
 #define CRC_CONFIG_VERSION				261116
 
