@@ -4,7 +4,7 @@
 
 namespace crc {
 
-uint16_t crc16(const uint8_t * data, uint16_t length) {
+uint16_t crc16(const uint8_t * data, size_t length) {
 	uint16_t crc = CRC16_INIT;
 
 	while(length--) {
@@ -16,7 +16,7 @@ uint16_t crc16(const uint8_t * data, uint16_t length) {
 		for(uint8_t mask = 0b10000000; mask; mask >>= 1) {
 		#endif
 			uint8_t bit = (byte & mask) ? 1 : 0;
-			uint8_t msb = crc >> 15;
+			uint8_t msb = uint8_t((crc >> 15) & 1);
 
 			crc <<= 1;
 			

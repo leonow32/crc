@@ -10,7 +10,7 @@
 #endif
 
 namespace crc {
-	uint16_t crc16(const uint8_t * data, uint16_t length);
+	uint16_t crc16(const uint8_t * data, size_t length);
 }
 
 #endif

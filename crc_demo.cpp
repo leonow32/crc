@@ -18,7 +18,7 @@ void crc16_cmd(int argc, char * argv[]) {
 	uint16_t value = crc16(data, length);
 	timer.end();
 
-	printf("Len: %u \n", length);
+	printf("Len: %zu \n", length);
 	printf("CRC: %04X \n", value);
 	timer.print();
 }
